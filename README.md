@@ -6,7 +6,7 @@ Live site: https://ranpinhas.github.io
 
 ## Featured projects
 
-- GOLA — marble game built as a real app (TypeScript / React), live build linked from the site
+- GOOLA — marble game built as a real app (TypeScript / React), live build linked from the site
 - Defibrillator in the Field (DefiLoRa) — real-time mapping of mobile defibrillators, hybrid cellular + LoRa mesh alerts
 - Meet Woof — Kotlin Android app for dog owners, Firebase and Gemini AI
 - CNN Shape Recognition — convolutional neural network from scratch in vanilla JavaScript
